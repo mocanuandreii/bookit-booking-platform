@@ -1,0 +1,26 @@
+{
+  "name": "rezervari-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "build:clean": "rm -rf dist && tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.758.0",
+    "@aws-sdk/lib-dynamodb": "^3.758.0",
+    "@aws-sdk/client-sns": "^3.758.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.758.0",
+    "uuid": "^11.1.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.147",
+    "@types/uuid": "^10.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/node": "^22.13.5",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
